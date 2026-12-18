@@ -1,0 +1,10 @@
+body { background: #f4f6f8; color: #1d2733; font-family: 'Source Sans 3', system-ui, sans-serif; }
+h1, h2, h3, h5, .brand { font-family: 'Literata', Georgia, serif; }
+.topbar { background: #173a5e; }
+.topbar a { color: #dce7f2; text-decoration: none; }
+.topbar a.active { color: #fff; border-bottom: 2px solid #e8b04b; }
+.btn-primary { --bs-btn-bg: #173a5e; --bs-btn-border-color: #173a5e; --bs-btn-hover-bg: #0f2a45; --bs-btn-hover-border-color: #0f2a45; --bs-btn-disabled-bg: #173a5e; }
+.catalog { background: #fff; border: 1px solid #d5dde5; border-left: 6px solid #2d6a8f; border-radius: 4px; }
+.hero { border-bottom: 3px double #173a5e; }
+a { color: #1c5a85; }
+.abstract { max-width: 75ch; line-height: 1.7; }
